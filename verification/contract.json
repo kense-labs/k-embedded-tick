@@ -1,0 +1,8 @@
+{
+  "scope": "硬件环绕计数器节拍差值换算器，按模数 M 精确处理计数器跨回绕点（now < prev）的无符号节拍差。",
+  "domain": "模数 16 下的起止计数值（含跨回绕与越界）共 48 组节拍换算。",
+  "mutant": [
+    "    let delta = if now >= prev { now - prev } else { (modulus - prev) + now };",
+    "    let delta = if now >= prev { now - prev } else { prev - now };"
+  ]
+}
