@@ -1,4 +1,4 @@
-namespace core;
+namespace embedded_tick_core;
 
 import std;
 

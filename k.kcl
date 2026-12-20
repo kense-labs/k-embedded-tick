@@ -1,6 +1,6 @@
 package {
     name = "embedded_tick"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1145 K 计时节拍换算 (系统互操作 / 嵌入式系统)"

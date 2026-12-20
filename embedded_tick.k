@@ -1,7 +1,7 @@
 namespace embedded_tick;
 
 import std;
-import .internal.core;
+import .internal.embedded_tick_core;
 
 struct TickDelta {
     ok:      bool = false,
@@ -16,7 +16,7 @@ fn tick_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn elapsed_ticks(prev: i64, now: i64, modulus: i64) -> TickDelta {
-    if !core::tick_valid(prev, modulus) || !core::tick_valid(now, modulus) {
+    if !embedded_tick_core::tick_valid(prev, modulus) || !embedded_tick_core::tick_valid(now, modulus) {
         return TickDelta { ok: false, rc: 1, .. };
     }
     let wrapped = now < prev;
