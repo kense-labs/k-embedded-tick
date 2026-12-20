@@ -1,6 +1,6 @@
 # k-embedded-tick
 
-K1145 · 计时节拍换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1145 · 计时节拍换算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 硬件环绕计数器节拍差值换算器，按模数 M 精确处理计数器跨回绕点（now < prev）的无符号节拍差。
 
@@ -11,7 +11,7 @@ K1145 · 计时节拍换算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import embedded_tick;`：
 
 ```sh
-k add kense-labs/k-embedded-tick --version "^0.1.0"
+k add kense-labs/k-embedded-tick --version "^0.1.1"
 k lock
 k audit
 ```
