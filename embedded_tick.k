@@ -10,12 +10,12 @@ struct TickDelta {
     wrapped: bool = false,
 }
 
-fn tick_diagnostic(rc: i64) -> const u8[:] {
+inline fn tick_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "counter reading out of 0..modulus-1 bounds";
 }
 
-fn elapsed_ticks(prev: i64, now: i64, modulus: i64) -> TickDelta {
+inline fn elapsed_ticks(prev: i64, now: i64, modulus: i64) -> TickDelta {
     if !embedded_tick_core::tick_valid(prev, modulus) || !embedded_tick_core::tick_valid(now, modulus) {
         return TickDelta { ok: false, rc: 1, .. };
     }
